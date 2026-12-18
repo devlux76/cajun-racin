@@ -10,8 +10,8 @@
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-    <script type="module" crossorigin src="./assets/index-BTGdLSaC.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CmzM4bPf.css">
+    <script type="module" crossorigin src="./assets/index-DPLEIG0y.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Bd8OR_8t.css">
   </head>
   <body>
     <canvas id="game" tabindex="0" aria-label="Cajun Racin' game view"></canvas>
@@ -33,6 +33,7 @@
           <dt>Space / Shift</dt><dd>Boost (grab green jugs)</dd>
           <dt>C</dt><dd>Camera</dd>
           <dt>M · N</dt><dd>Sound · Music</dd>
+          <dt>F</dt><dd>Fullscreen</dd>
           <dt>Esc</dt><dd>Pause</dd>
         </dl>
         <p class="tip">Hit a log broadside at speed to jump it. Hit it end-on and you'll stall. Gamepad works too.</p>
@@ -63,6 +64,8 @@
     </section>
     <div id="banner" aria-live="assertive"></div>
     <div id="caption" aria-live="polite"><b></b><span></span></div>
+
+    <button id="fs-button" aria-label="Fullscreen" title="Fullscreen (F)" hidden></button>
 
     <section id="rotate" class="overlay" hidden>
       <div class="card">
