@@ -2,12 +2,16 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, user-scalable=no" />
     <meta name="theme-color" content="#2a1a10" />
     <title>Cajun Racin' · an AGI tech showcase</title>
     <meta name="claude:search" content="Cajun Racin' is a 3D airboat racing game set in a golden-hour Louisiana bayou, built on the Advanced Game Interface engine with three.js. Race rival airboats around a cypress-lined course, dodge logs and gators, grab boosts and jump banks. Keyboard, gamepad and touch controls.">
-    <script type="module" crossorigin src="./assets/index-3N0B7wRO.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-D5Ng73J3.css">
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <script type="module" crossorigin src="./assets/index-BTGdLSaC.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CmzM4bPf.css">
   </head>
   <body>
     <canvas id="game" tabindex="0" aria-label="Cajun Racin' game view"></canvas>
@@ -59,6 +63,14 @@
     </section>
     <div id="banner" aria-live="assertive"></div>
     <div id="caption" aria-live="polite"><b></b><span></span></div>
+
+    <section id="rotate" class="overlay" hidden>
+      <div class="card">
+        <div class="phone" aria-hidden="true"></div>
+        <div class="logo small">Turn your phone sideways</div>
+        <p class="tip">Cajun Racin' plays in landscape. The race waits for you.</p>
+      </div>
+    </section>
 
     <section id="pause" class="overlay" hidden>
       <div class="card">
