@@ -10,3 +10,11 @@ line shows as a caption only, and the synthesized zydeco band plays.
 
 Voice lines duck the music automatically. Any format the browser decodes works if you
 change the extension in `voice.ts`.
+
+## Title song
+
+`title-song.m4a` is the approved 84-second honky-tonk title loop. Its decoded buffer
+loops from 0:00 to 1:24. Select **Play title music** to unlock audio on the title
+screen. The race soundtrack and synthesized fallback are unchanged.
+Audio originated in YuE2 with the Milliwatt Labs MLX conversion; no model weights
+are shipped. This preview is for the personal/free game.
